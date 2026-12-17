@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Kyiv Metro</string>
+
+    <!-- UI labels -->
+    <string name="line_red">Red</string>
+    <string name="line_green">Green</string>
+    <string name="line_blue">Blue</string>
+    <string name="label_from">From</string>
+    <string name="label_to">To</string>
+    <string name="placeholder_select_station">Select station</string>
+    <string name="cd_select_line_color">Select metro line color</string>
+    <string name="cd_zoom_in">Zoom in</string>
+    <string name="cd_zoom_out">Zoom out</string>
+    <string name="cd_reset_view">Reset map view</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">System</string>
+    <string name="language_system_description">Ukrainian on Ukrainian devices, otherwise English</string>
+    <string name="language_english">English</string>
+    <string name="language_ukrainian">Ukrainian</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_close_settings">Close settings</string>
+    <string name="cd_show_navigation_panel">Show station selector</string>
+    <string name="settings_project_page">Project page</string>
+    <string name="cd_open_project_page">Open project page in browser</string>
+
+    <!-- Red line (Sviatoshynsko-Brovarska) -->
+    <string name="station_akademmistechko">Akademmistechko</string>
+    <string name="station_zhytomyrska">Zhytomyrska</string>
+    <string name="station_sviatoshyn">Sviatoshyn</string>
+    <string name="station_nyvky">Nyvky</string>
+    <string name="station_beresteiska">Beresteiska</string>
+    <string name="station_shuliavska">Shuliavska</string>
+    <string name="station_politekhnichnyi_instytut">Politekhnichnyi Instytut</string>
+    <string name="station_vokzalna">Vokzalna</string>
+    <string name="station_universytet">Universytet</string>
+    <string name="station_teatralna">Teatralna</string>
+    <string name="station_khreshchatyk">Khreshchatyk</string>
+    <string name="station_arsenalna">Arsenalna</string>
+    <string name="station_dnipro">Dnipro</string>
+    <string name="station_hydropark">Hydropark</string>
+    <string name="station_livoberezhna">Livoberezhna</string>
+    <string name="station_darnytsia">Darnytsia</string>
+    <string name="station_chernihivska">Chernihivska</string>
+    <string name="station_lisova">Lisova</string>
+
+    <!-- Blue line (Obolonsko-Teremkivska) -->
+    <string name="station_heroiv_dnipra">Heroiv Dnipra</string>
+    <string name="station_minska">Minska</string>
+    <string name="station_obolon">Obolon</string>
+    <string name="station_pochaina">Pochaina</string>
+    <string name="station_tarasa_shevchenka">Tarasa Shevchenka</string>
+    <string name="station_kontraktova_ploshcha">Kontraktova Ploshcha</string>
+    <string name="station_poshtova_ploshcha">Poshtova Ploshcha</string>
+    <string name="station_maidan_nezalezhnosti">Maidan Nezalezhnosti</string>
+    <string name="station_ploshcha_ukrainskykh_heroiv">Ploshcha Ukrainskykh Heroiv</string>
+    <string name="station_olimpiiska">Olimpiiska</string>
+    <string name="station_palats_ukraina">Palats Ukraina</string>
+    <string name="station_lybidska">Lybidska</string>
+    <string name="station_demiivska">Demiivska</string>
+    <string name="station_holosiivska">Holosiivska</string>
+    <string name="station_vasylkivska">Vasylkivska</string>
+    <string name="station_vystavkovyi_tsentr">Vystavkovyi Tsentr</string>
+    <string name="station_ipodrom">Ipodrom</string>
+    <string name="station_teremky">Teremky</string>
+
+    <!-- Green line (Syretsko-Pecherska) -->
+    <string name="station_syrets">Syrets</string>
+    <string name="station_dorohozhychi">Dorohozhychi</string>
+    <string name="station_lukyanivska">Lukyanivska</string>
+    <string name="station_zoloti_vorota">Zoloti Vorota</string>
+    <string name="station_palats_sportu">Palats Sportu</string>
+    <string name="station_klovska">Klovska</string>
+    <string name="station_pecherska">Pecherska</string>
+    <string name="station_zvirynetska">Zvirynetska</string>
+    <string name="station_vydubychi">Vydubychi</string>
+    <string name="station_slavutych">Slavutych</string>
+    <string name="station_osokorky">Osokorky</string>
+    <string name="station_pozniaky">Pozniaky</string>
+    <string name="station_kharkivska">Kharkivska</string>
+    <string name="station_vyrlytsia">Vyrlytsia</string>
+    <string name="station_boryspilska">Boryspilska</string>
+    <string name="station_chervonyi_khutir">Chervonyi Khutir</string>
+</resources>

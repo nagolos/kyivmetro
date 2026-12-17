@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Київське Метро</string>
+
+    <!-- UI labels -->
+    <string name="line_red">Червона</string>
+    <string name="line_green">Зелена</string>
+    <string name="line_blue">Синя</string>
+    <string name="label_from">Звідки</string>
+    <string name="label_to">Куди</string>
+    <string name="placeholder_select_station">Оберіть станцію</string>
+    <string name="cd_select_line_color">Оберіть колір лінії метро</string>
+    <string name="cd_zoom_in">Збільшити</string>
+    <string name="cd_zoom_out">Зменшити</string>
+    <string name="cd_reset_view">Скинути вигляд мапи</string>
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_language">Мова</string>
+    <string name="language_system">Системна</string>
+    <string name="language_system_description">Українська на пристроях з українською, інакше англійська</string>
+    <string name="language_english">Англійська</string>
+    <string name="language_ukrainian">Українська</string>
+    <string name="cd_open_settings">Відкрити налаштування</string>
+    <string name="cd_close_settings">Закрити налаштування</string>
+    <string name="cd_show_navigation_panel">Показати вибір станцій</string>
+    <string name="settings_project_page">Сторінка проєкту</string>
+    <string name="cd_open_project_page">Відкрити сторінку проєкту в браузері</string>
+
+    <!-- Red line (Святошинсько-Броварська) -->
+    <string name="station_akademmistechko">Академмістечко</string>
+    <string name="station_zhytomyrska">Житомирська</string>
+    <string name="station_sviatoshyn">Святошин</string>
+    <string name="station_nyvky">Нивки</string>
+    <string name="station_beresteiska">Берестейська</string>
+    <string name="station_shuliavska">Шулявська</string>
+    <string name="station_politekhnichnyi_instytut">Політехнічний інститут</string>
+    <string name="station_vokzalna">Вокзальна</string>
+    <string name="station_universytet">Університет</string>
+    <string name="station_teatralna">Театральна</string>
+    <string name="station_khreshchatyk">Хрещатик</string>
+    <string name="station_arsenalna">Арсенальна</string>
+    <string name="station_dnipro">Дніпро</string>
+    <string name="station_hydropark">Гідропарк</string>
+    <string name="station_livoberezhna">Лівобережна</string>
+    <string name="station_darnytsia">Дарниця</string>
+    <string name="station_chernihivska">Чернігівська</string>
+    <string name="station_lisova">Лісова</string>
+
+    <!-- Blue line (Оболонсько-Теремківська) -->
+    <string name="station_heroiv_dnipra">Героїв Дніпра</string>
+    <string name="station_minska">Мінська</string>
+    <string name="station_obolon">Оболонь</string>
+    <string name="station_pochaina">Почайна</string>
+    <string name="station_tarasa_shevchenka">Тараса Шевченка</string>
+    <string name="station_kontraktova_ploshcha">Контрактова площа</string>
+    <string name="station_poshtova_ploshcha">Поштова площа</string>
+    <string name="station_maidan_nezalezhnosti">Майдан Незалежності</string>
+    <string name="station_ploshcha_ukrainskykh_heroiv">Площа Українських Героїв</string>
+    <string name="station_olimpiiska">Олімпійська</string>
+    <string name="station_palats_ukraina">Палац Україна</string>
+    <string name="station_lybidska">Либідська</string>
+    <string name="station_demiivska">Деміївська</string>
+    <string name="station_holosiivska">Голосіївська</string>
+    <string name="station_vasylkivska">Васильківська</string>
+    <string name="station_vystavkovyi_tsentr">Виставковий центр</string>
+    <string name="station_ipodrom">Іподром</string>
+    <string name="station_teremky">Теремки</string>
+
+    <!-- Green line (Сирецько-Печерська) -->
+    <string name="station_syrets">Сирець</string>
+    <string name="station_dorohozhychi">Дорогожичі</string>
+    <string name="station_lukyanivska">Лук\'янівська</string>
+    <string name="station_zoloti_vorota">Золоті Ворота</string>
+    <string name="station_palats_sportu">Палац спорту</string>
+    <string name="station_klovska">Кловська</string>
+    <string name="station_pecherska">Печерська</string>
+    <string name="station_zvirynetska">Звіринецька</string>
+    <string name="station_vydubychi">Видубичі</string>
+    <string name="station_slavutych">Славутич</string>
+    <string name="station_osokorky">Осокорки</string>
+    <string name="station_pozniaky">Позняки</string>
+    <string name="station_kharkivska">Харківська</string>
+    <string name="station_vyrlytsia">Вирлиця</string>
+    <string name="station_boryspilska">Бориспільська</string>
+    <string name="station_chervonyi_khutir">Червоний Хутір</string>
+</resources>
