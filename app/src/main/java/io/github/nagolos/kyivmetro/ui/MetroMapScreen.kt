@@ -33,7 +33,7 @@ import io.github.nagolos.kyivmetro.model.MetroLine
 import io.github.nagolos.kyivmetro.model.MetroMapData
 import io.github.nagolos.kyivmetro.settings.AppLanguage
 import io.github.nagolos.kyivmetro.settings.ProvideAppLanguage
-import io.github.nagolos.kyivmetro.ui.theme.KyMapTheme
+import io.github.nagolos.kyivmetro.ui.theme.KyivMetroTheme
 import kotlinx.coroutines.launch
 
 @Composable
@@ -195,7 +195,7 @@ fun MetroMapScreen(
 @Preview(name = "Kyiv Metro Map (Light)", showBackground = true, showSystemUi = true)
 @Composable
 fun MetroMapScreenPreview() {
-    KyMapTheme(dynamicColor = false) {
+    KyivMetroTheme(dynamicColor = false) {
         MetroMapScreen()
     }
 }
@@ -203,7 +203,7 @@ fun MetroMapScreenPreview() {
 @Preview(name = "Kyiv Metro Route (Light)", showBackground = true, showSystemUi = true)
 @Composable
 fun MetroMapScreenRoutePreview() {
-    KyMapTheme(dynamicColor = false) {
+    KyivMetroTheme(dynamicColor = false) {
         MetroMapScreen(
             initialOriginLine = MetroLine.RED,
             initialOriginStationId = "universytet",
@@ -216,7 +216,7 @@ fun MetroMapScreenRoutePreview() {
 @Preview(name = "Kyiv Metro Panel Hidden", showBackground = true, showSystemUi = true)
 @Composable
 fun MetroMapScreenPanelHiddenPreview() {
-    KyMapTheme(dynamicColor = false) {
+    KyivMetroTheme(dynamicColor = false) {
         MetroMapScreen(
             initialOriginLine = MetroLine.RED,
             initialOriginStationId = "universytet",
@@ -230,7 +230,7 @@ fun MetroMapScreenPanelHiddenPreview() {
 @Preview(name = "Kyiv Metro Settings Open", showBackground = true, showSystemUi = true)
 @Composable
 fun MetroMapScreenSettingsOpenPreview() {
-    KyMapTheme(dynamicColor = false) {
+    KyivMetroTheme(dynamicColor = false) {
         MetroMapScreen(
             initialDrawerValue = DrawerValue.Open
         )
@@ -241,7 +241,7 @@ fun MetroMapScreenSettingsOpenPreview() {
 @Composable
 fun MetroMapScreenUkrainianPreview() {
     ProvideAppLanguage(language = AppLanguage.UKRAINIAN) {
-        KyMapTheme(dynamicColor = false) {
+        KyivMetroTheme(dynamicColor = false) {
             MetroMapScreen(
                 selectedLanguage = AppLanguage.UKRAINIAN,
                 initialOriginLine = MetroLine.RED,
@@ -261,7 +261,7 @@ fun MetroMapScreenUkrainianPreview() {
 )
 @Composable
 fun MetroMapScreenDarkPreview() {
-    KyMapTheme(dynamicColor = false) {
+    KyivMetroTheme(dynamicColor = false) {
         MetroMapScreen()
     }
 }

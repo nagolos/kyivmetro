@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "KyMap"
+rootProject.name = "KyivMetro"
 include(":app")

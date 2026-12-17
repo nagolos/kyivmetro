@@ -44,7 +44,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import io.github.nagolos.kyivmetro.R
 import io.github.nagolos.kyivmetro.settings.AppLanguage
-import io.github.nagolos.kyivmetro.ui.theme.KyMapTheme
+import io.github.nagolos.kyivmetro.ui.theme.KyivMetroTheme
 
 private const val PROJECT_PAGE_URL = "https://github.com/nagolos/kyivmetro"
 
@@ -241,7 +241,7 @@ private fun OpenInNewGlyph(
 @Preview(name = "Settings Drawer", showBackground = true)
 @Composable
 private fun SettingsDrawerSheetPreview() {
-    KyMapTheme(dynamicColor = false) {
+    KyivMetroTheme(dynamicColor = false) {
         SettingsDrawerSheet(
             drawerState = rememberDrawerState(initialValue = DrawerValue.Open),
             selectedLanguage = AppLanguage.SYSTEM,

@@ -42,7 +42,7 @@ fun resolveAppLocale(language: AppLanguage, systemLocale: Locale): Locale =
     }
 
 object LanguagePreferences {
-    private const val PREFS_NAME = "kymap_settings"
+    private const val PREFS_NAME = "kyivmetro_settings"
     private const val KEY_LANGUAGE = "app_language"
 
     fun load(context: Context): AppLanguage {

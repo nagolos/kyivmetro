@@ -13,7 +13,7 @@ import androidx.compose.ui.Modifier
 import io.github.nagolos.kyivmetro.settings.LanguagePreferences
 import io.github.nagolos.kyivmetro.settings.ProvideAppLanguage
 import io.github.nagolos.kyivmetro.ui.MetroMapScreen
-import io.github.nagolos.kyivmetro.ui.theme.KyMapTheme
+import io.github.nagolos.kyivmetro.ui.theme.KyivMetroTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -25,7 +25,7 @@ class MainActivity : ComponentActivity() {
             }
 
             ProvideAppLanguage(language = selectedLanguage) {
-                KyMapTheme {
+                KyivMetroTheme {
                     MetroMapScreen(
                         selectedLanguage = selectedLanguage,
                         onLanguageSelected = { newLanguage ->
