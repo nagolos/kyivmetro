@@ -42,6 +42,4 @@ If the app's privacy practices ever change in a future update, this policy will 
 
 If you have any questions or privacy inquiries regarding Kyiv Metro, please contact the developer:
 
-- **Developer:** [Developer / Entity Name]
-- **Email:** [your-email@example.com]
 - **GitHub Issues:** https://github.com/nagolos/kyivmetro/issues
