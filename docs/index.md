@@ -1,2 +1,2 @@
-# Simple Kyiv Metro map docs
+# Kyiv Metro map
 [Privacy Page](./privacy.md)
