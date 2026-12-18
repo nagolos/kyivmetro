@@ -3,7 +3,6 @@
 **Effective Date:** December 18, 2026  
 **Last Updated:** December 18, 2026  
 **App Name:** Kyiv Metro (`io.github.nagolos.kyivmetro`)  
-**Developer:** [Developer / Entity Name]
 
 ## Overview
 
